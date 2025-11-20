@@ -1,0 +1,98 @@
+<!DOCTYPE html><html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Educación</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #eef3ff;
+        }
+        header {
+            background-color: #3b6cff;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        /* Menú */
+        nav {
+            background-color: #2448b8;
+            overflow: hidden;
+            display: flex;
+            justify-content: center;
+        }
+        nav a {
+            color: white;
+            padding: 14px 20px;
+            text-decoration: none;
+            display: block;
+            transition: transform 0.3s ease, background 0.3s;
+        }
+        nav a:hover {
+            background-color: #3b6cff;
+            transform: scale(1.1);
+        }
+        /* Secciones */
+        section {
+            padding: 20px;
+        }
+        .cuadro {
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+            opacity: 0;
+            transform: translateY(20px);
+            animation: subir 0.8s forwards;
+        }
+        /* Animación de entrada */
+        @keyframes subir {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        footer {
+            background-color: #3b6cff;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body><header>
+    <h1>La Importancia de la Educación</h1>
+</header><nav>
+    <a href="#educacion">¿Qué es?</a>
+    <a href="#importancia">Importancia</a>
+    <a href="#tipos">Tipos</a>
+</nav><section>
+    <div id="educacion" class="cuadro">
+        <h2>¿Qué es la educación?</h2>
+        <p>La educación permite adquirir conocimientos y valores para el desarrollo personal y social. </p>
+       <p> La educación es un proceso integral de formación que imparte conocimientos, habilidades y valores para el desarrollo personal y social.</p>
+       <p>  Es un derecho humano que posibilita el crecimiento individual, fomenta la ciudadanía y contribuye al desarrollo sostenible.</p>
+    </div><div id="importancia" class="cuadro">
+    <h2>¿Por qué es importante?</h2>
+    <ul>
+        <li> Es importante porque fomenta el desarrollo personal y social, mejora la calidad de vida y contribuye al crecimiento económico. </li>
+        <li>  A nivel individual, aumenta las oportunidades laborales, proporciona estabilidad financiera </li>
+        <li>Desarrollo personal.</li>
+        <li>Mejores oportunidades de empleo.</li>
+        <li>Promueve valores.</li>
+        <li>Avance de la sociedad.</li>
+    </ul>
+</div>
+
+<div id="tipos" class="cuadro">
+    <h2>Tipos de educación</h2>
+    <p><b>Formal:</b> Se imparte en centros educativos, está regulada por ley, es planificada y conduce a títulos y certificados oficiales..<br>
+       <b>No formal:</b> Es un aprendizaje estructurado, pero que no es parte del sistema formal. Suele estar relacionado con el desarrollo de habilidades específicas y puede incluir cursos, talleres o seminarios.<br>
+       <b>Informal:</b> Se adquiere de manera espontánea y no planificada a través de las experiencias cotidianas, la interacción social y la observación..</p>
+</div>
+
+</section><footer>
+    <p>© 2025 Página escolar</p>
+</footer></body>
+</html>
